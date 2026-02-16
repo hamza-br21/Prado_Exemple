@@ -1,0 +1,27 @@
+# Composer
+/vendor/
+composer.lock
+
+# Docker volumes
+db_data/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# PRADO runtime cache
+protected/runtime/
+protected/assets/
+
+# MySQL local dumps
+*.sql~
