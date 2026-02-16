@@ -1,7 +1,0 @@
-<com:TContent ID="Content">
-
-<com:TDatePicker Id="datePicker" InputMode="DropDownList"/>
-
-<com:TActiveLabel id="lblStatus"/>
-<com:TActiveButton id="btnUpdate" Text="Update" OnClick="updateLbl"/>
-</com:TContent>

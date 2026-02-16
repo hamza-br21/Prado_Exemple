@@ -1,7 +1,0 @@
-<com:TContent ID="Content">
-
-<com:TNumberFormat Value="349.999" Pattern="#.00" />
-
-<com:TNumberFormat Value="349.99" Pattern="#.00" />
-
-</com:TContent>
